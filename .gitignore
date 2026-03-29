@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+dist/
+build/
+.DS_Store
+
+# Environment Variables
+.env
+.env.local
+
+# IDE Files
+.vscode/
+.idea/
+
+# Backend specific
+backend/node_modules/
+backend/.env
+
+# Frontend specific
+frontend/node_modules/
+frontend/dist/

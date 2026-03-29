@@ -1,0 +1,27 @@
+.login-form-container {
+    max-width: 400px;
+    margin: 0 auto;
+    background-color: var(--white);
+    padding: 3rem;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    border: 1px solid #eee;
+}
+
+.login-form-container h1 {
+    margin-bottom: 2rem;
+}
+
+.login-form .form-group {
+    margin-bottom: 1.5rem;
+}
+
+.login-form .error-msg {
+    margin-bottom: 1rem;
+    color: #dc3545;
+    background-color: #f8d7da;
+    padding: 0.8rem;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    text-align: center;
+}
